@@ -1,0 +1,306 @@
+@font-face {
+  font-family: eyregular;
+  src: url(https://assets.aempreprod.ey.com/etc/designs/zg/eydff/desktop/assets/fonts/eyinterstate/EYInterstate-Regular.woff);
+}
+
+#calc-title,
+#calc-tbody,
+.exportBtn,
+#calc-info {
+  font-family: eyregular !important;
+
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+.p-none {
+  display: none;
+}
+
+.p-block {
+  display: table-cell;
+}
+
+@media (min-width: 576px) {
+  .p-xs {
+    display: table-cell;
+  }
+}
+
+@media (min-width: 576px) {
+  .p-x1s-1 {
+    display: table-cell;
+  }
+}
+
+@media (min-width: 768px) {
+  .p-xs {
+    display: table-cell;
+  }
+
+  .p-sm {
+    display: table-cell;
+  }
+}
+
+@media (min-width: 992px) {
+  .p-xs {
+    display: table-cell;
+  }
+
+  .p-sm {
+    display: table-cell;
+  }
+
+  .p-md {
+    display: table-cell;
+  }
+}
+
+@media (min-width: 1200px) {
+  .p-xs {
+    display: table-cell;
+  }
+
+  .p-sm {
+    display: table-cell;
+  }
+
+  .p-md {
+    display: table-cell;
+  }
+
+  .p-lg {
+    display: table-cell;
+  }
+}
+
+@media (min-width: 1200px) {
+  .p-xs {
+    display: table-cell;
+  }
+
+  .p-sm {
+    display: table-cell;
+  }
+
+  .p-md {
+    display: table-cell;
+  }
+
+  .p-lg {
+    display: table-cell;
+  }
+
+  .p-xl {
+    display: table-cell;
+  }
+}
+
+input[type="text"],
+input[type="number"] {
+  max-width: 75px !important;
+  text-align: right !important;
+
+}
+
+th,
+td {
+  width: 1% !important;
+}
+
+.tg {
+  border-collapse: collapse;
+  border-spacing: 0;
+  table-layout: fixed;
+}
+
+.tg td {
+  border: 1px solid #ccc;
+  font-size: 12px;
+  overflow: hidden;
+  padding: 10px 5px;
+  white-space: nowrap;
+}
+
+.tg th {
+  border-bottom: 1px solid #cccccc;
+  font-size: 12px;
+  font-weight: normal;
+  overflow: hidden;
+  padding: 10px 5px;
+  word-break: normal;
+}
+
+.tg .tg-pl4d {
+  text-align: center;
+  color: #f6f6fa;
+  vertical-align: bottom;
+  background-color: #2e2e38;
+}
+
+.tg .tg-k5ic {
+  border: 1px solid #555;
+  color: #f6f6fa;
+  font-weight: bold;
+  text-align: right;
+  vertical-align: bottom;
+  background-color: #2e2e38;
+  line-height: 1.4em;
+  padding: 1rem 1rem;
+}
+
+.tg .tg-1kp4 {
+  font-weight: bold;
+  text-align: left;
+  vertical-align: middle;
+  background-color: #ffffff;
+}
+
+.tg .tg-3mwn {
+  text-align: right;
+  vertical-align: middle;
+}
+
+.tg .tg-3mwi {
+  text-align: left;
+  vertical-align: center;
+  padding: none !important;
+  margin: none;
+}
+
+.tg .tg-3mwo {
+  text-align: left;
+  vertical-align: middle;
+}
+
+.tg tr {
+  background-color: #ffffff;
+}
+
+.tg th {
+  background-color: #ffffff;
+}
+
+input {
+  border: 1px solid #cccccc;
+}
+
+.tg tr:hover td {
+  background-color: FDE411;
+}
+
+.tg tr:hover t {
+  background-color: FDE411;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 52px;
+  height: 26px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #555;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+input:checked+.slider {
+  background-color: #fde412;
+}
+
+input:focus+.slider {
+  box-shadow: 0 0 1px #000000;
+}
+
+input:checked+.slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+/* Rounded sliders */
+.slider.round {
+  border-radius: 26px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
+.exportBtn {
+  border: 1px solid #2E2E38;
+  display: inline-block;
+  cursor: pointer;
+  color: #2E2E38;
+  font-family: eyregular !important;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 6px 24px;
+  text-decoration: none;
+  background:none;
+}
+
+.exportBtn:hover {
+  background: #2E2E38 0% 0% no-repeat padding-box;
+  border: 1px solid #2E2E38;
+  color: #FFFFFF;
+}
+
+#info {
+  list-style: '*';
+}
+
+#info>li {
+  padding-left: 10px;
+  color: darkslategrey;
+}
+
+#calc-tbody {
+  overflow-x: auto;
+  /* Hide the horizontal scroll */
+}
+
+.input-red-alert:focus,
+.input-red-alert {
+  border: 3px solid #B30000;
+}
+
+.red-alert {
+  color: #B30000;
+}

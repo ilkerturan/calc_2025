@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title></title>
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+
+<body id="root">
+  <h2 id="calc-title">Netten Brüte Maaş Hesaplama</h2>
+
+  <div id="calc-tbody">
+    <div>
+      <ul id="calc-info">
+        <li>Hücrelere sayısal bir değer girilmelidir. Tüm girdiler ve hesaplamalar Türk Lirası (₺) kullanılarak
+          yapılmaktadır.</li>
+        <li>Değeri girdiğiniz hücrenin altındaki satırlar aynı girdi baz alınarak otomatik olarak güncellenecektir.</li>
+        <li>Asgari ücretten daha düşük değerde giriş yapıldığında hesaplama doğru bir şekilde gerçekleşmemektedir.</li>
+        <li>Aşağıdaki hesaplama tablosunda 2025 yılı için açıklanan parametreler kullanılmıştır. Hesaplama tablosu
+          yalnızca tabloda yer alan girdiler uyarınca sonuç vermekte olup kesin bordro çalışmalarında daha detaylı olan
+          girdilere göre farklılıklar oluşabilecektir. Dolayısıyla bu hesaplamanın yalnızca genel bilgi amaçlı olarak
+          kullanılması ve detaylı bordro çalışmaları için konusunda uzman ekibimize başvurulması tavsiye olunur.</li>
+      </ul>
+    </div>
+    <table id="results" class="tg" name="gross2net_calc" tabindex="0">
+      <thead>
+        <tr>
+          <th class="tg-k5ic">Aylar</th>
+          <th class="tg-k5ic">Net Ücret (₺)</th>
+          <th class="tg-k5ic">SGK İşçi Payı (%14)</th>
+          <th class="tg-k5ic">İşsizlik İşçi Payı (%1)</th>
+          <th class="tg-k5ic">Gelir Vergisi Matrahı</th>
+          <th class="tg-k5ic">Kümülatif Gelir Vergisi Matrahı</th>
+          <th class="tg-k5ic">Hesaplanan Gelir Vergisi</th>
+          <th class="tg-k5ic">İstisnaya Tekabül Eden Asgari Ücret Gelir Vergisi</th>
+          <th class="tg-k5ic">Ödenecek Gelir Vergisi</th>
+          <th class="tg-k5ic">Damga Vergisi Matrahı</th>
+          <th class="tg-k5ic">Damga Vergisi</th>
+          <th class="tg-k5ic">Brüt Ücret (₺)</th>
+          <th class="tg-k5ic">SGK İşveren Payı (%20,75)</th>
+          <th class="tg-k5ic">İşsizlik İşveren Payı (%2)</th>
+          <th class="tg-k5ic">5% İşveren Hissesi Desteği</th>
+          <th class="tg-k5ic">İşveren Maliyeti</th>
+          <th class="tg-k5ic">İşveren Maliyeti %5 İndirimli</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr id="r1">
+          <td class="tg-3mwo">Ocak</td>
+          <td class="tg-3mwi"><input id="brut_1" name="brut_1" type="number" onkeyup="N2G.fillInputs(1)" /></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+        </tr>
+        <tr id="r2">
+          <td class="tg-3mwo">Şubat</td>
+          <td class="tg-3mwi"><input id="brut_2" name="brut_2" type="number" onkeyup="N2G.fillInputs(2)" /></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+        </tr>
+        <tr id="r3">
+          <td class="tg-3mwo">Mart</td>
+          <td class="tg-3mwi"><input id="brut_3" name="brut_3" type="number" onkeyup="N2G.fillInputs(3)" /></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+        </tr>
+        <tr id="r4">
+          <td class="tg-3mwo">Nisan</td>
+          <td class="tg-3mwi"><input id="brut_4" name="brut_4" type="number" onkeyup="N2G.fillInputs(4)" /></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+        </tr>
+        <tr id="r5">
+          <td class="tg-3mwo">Mayıs</td>
+          <td class="tg-3mwi"><input id="brut_5" name="brut_5" type="number" onkeyup="N2G.fillInputs(5)" /></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+        </tr>
+        <tr id="r6">
+          <td class="tg-3mwo">Haziran</td>
+          <td class="tg-3mwi"><input id="brut_6" name="brut_6" type="number" onkeyup="N2G.fillInputs(6)" /></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+        </tr>
+        <tr id="r7">
+          <td class="tg-3mwo">Temmuz</td>
+          <td class="tg-3mwi"><input id="brut_7" name="brut_7" type="number" onkeyup="N2G.fillInputs(7)" /></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+        </tr>
+        <tr id="r8">
+          <td class="tg-3mwo">Ağustos</td>
+          <td class="tg-3mwi"><input id="brut_8" name="brut_8" type="number" onkeyup="N2G.fillInputs(8)" /></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+        </tr>
+        <tr id="r9">
+          <td class="tg-3mwo">Eylül</td>
+          <td class="tg-3mwi"><input id="brut_9" name="brut_9" type="number" onkeyup="N2G.fillInputs(9)" /></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+        </tr>
+        <tr id="r10">
+          <td class="tg-3mwo">Ekim</td>
+          <td class="tg-3mwi"><input id="brut_10" name="brut_10" type="number" onkeyup="N2G.fillInputs(10)" /></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+        </tr>
+        <tr id="r11">
+          <td class="tg-3mwo">Kasım</td>
+          <td class="tg-3mwi"><input id="brut_11" name="brut_11" type="number" onkeyup="N2G.fillInputs(11)" /></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+        </tr>
+        <tr id="r12">
+          <td class="tg-3mwo">Aralık</td>
+          <td class="tg-3mwi"><input id="brut_12" name="brut_12" type="number" onkeyup="N2G.fillInputs(12)" /></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+          <td class="tg-3mwn"></td>
+        </tr>
+        <tr id="r13">
+          <td class="tg-3mwo">Toplam:</td>
+          <td class="tg-3mwn sum_1"></td>
+          <td class="tg-3mwn sum_2"></td>
+          <td class="tg-3mwn sum_3"></td>
+          <td class="tg-3mwn sum_4"></td>
+          <td class="tg-3mwn sum_5"></td>
+          <td class="tg-3mwn sum_6"></td>
+          <td class="tg-3mwn sum_7"></td>
+          <td class="tg-3mwn sum_8"></td>
+          <td class="tg-3mwn sum_9"></td>
+          <td class="tg-3mwn sum_10"></td>
+          <td class="tg-3mwn sum_11"></td>
+          <td class="tg-3mwn sum_12"></td>
+          <td class="tg-3mwn sum_13"></td>
+          <td class="tg-3mwn sum_14"></td>
+          <td class="tg-3mwn sum_15"></td>
+          <td class="tg-3mwn sum_16"></td>
+        </tr>
+        <tr id="r14">
+          <td class="tg-3mwo">Ortalama:</td>
+          <td class="tg-3mwn avg_1"></td>
+          <td class="tg-3mwn avg_2"></td>
+          <td class="tg-3mwn avg_3"></td>
+          <td class="tg-3mwn avg_4"></td>
+          <td class="tg-3mwn avg_5"></td>
+          <td class="tg-3mwn avg_6"></td>
+          <td class="tg-3mwn avg_7"></td>
+          <td class="tg-3mwn avg_8"></td>
+          <td class="tg-3mwn avg_9"></td>
+          <td class="tg-3mwn avg_10"></td>
+          <td class="tg-3mwn avg_11"></td>
+          <td class="tg-3mwn avg_12"></td>
+          <td class="tg-3mwn avg_13"></td>
+          <td class="tg-3mwn avg_14"></td>
+          <td class="tg-3mwn avg_15"></td>
+          <td class="tg-3mwn avg_16"></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <script src="js/net2gross.js"></script>
+</body>
+
+</html>
